@@ -11,6 +11,7 @@
 name: Eklavya Sharma
 role: Technology Project Manager
 certified: CSM® | MBA (IT & Systems Management)
+           PMP® (In Progress)
 location: New Delhi, India
 pronouns: he/him
 ```
