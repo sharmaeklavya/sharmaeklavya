@@ -1,4 +1,4 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:00f5ff&height=200&section=header&text=Eklavya%20Sharma&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%C3%97%20Technology%20Project%20Manager&descAlignY=58&descSize=16"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0f0c29,50:302b63,100:00f5ff&amp;height=200&amp;section=header&amp;text=Eklavya%20Sharma&amp;fontSize=50&amp;fontColor=ffffff&amp;animation=fadeIn&amp;fontAlignY=38&amp;desc=Technology%20Project%20Manager%20%C3%97%20AI%20%26%20Digital%20Transformation&amp;descAlignY=58&amp;descSize=16"/>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=00F5FF&center=true&vCenter=true&width=600&lines=Full+stack+apps+with+React+%2B+Node+%2B+MongoDB;Shipping+software+with+AI+%2B+Agile;Idea+%E2%86%92+Prompt+%E2%86%92+Product;Open+to+collaborate+%F0%9F%9A%80" alt="Typing SVG"/>
