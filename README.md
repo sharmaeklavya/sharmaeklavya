@@ -13,8 +13,8 @@ role: Technology Project Manager
 certified: CSM® 
            PMP® (In Progress)
 education: MBA (IT & Systems Management)
-location: New Delhi, India
-pronouns: he/him
+location:  New Delhi, India
+pronouns:  he/him
 ```
 
 ### `> how.i.build`
