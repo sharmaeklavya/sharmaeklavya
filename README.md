@@ -10,8 +10,9 @@
 ```yaml
 name: Eklavya Sharma
 role: Technology Project Manager
-certified: CSM® | MBA (IT & Systems Management)
+certified: CSM® 
            PMP® (In Progress)
+education: MBA (IT & Systems Management)
 location: New Delhi, India
 pronouns: he/him
 ```
