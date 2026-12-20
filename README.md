@@ -31,10 +31,12 @@ pronouns: he/him
 ### `> featured.projects`
 | Project | What it does | Stack | Links |
 |---|---|---|---|
-| [**Chatter**](https://github.com/sharmaeklavya/chatter-app) | Real-time chat app with topic rooms, live user list and join/leave notices | Socket.IO · Express · React · Tailwind | [Live demo](https://proj-chatter.netlify.app) |
-| [**Invoice App**](https://github.com/sharmaeklavya/invoice-app) | Mobile-first invoicing app with role-based access (Admin / Manager / Executive) and PDF download | React · Express · MongoDB · Bootstrap | [Live demo](https://proj-invoice.netlify.app) |
+| [**TellyTick Local**] | Real-time Whatsapp chat for Business Owners. | TellyTick Local turns the chats on your phone into orders, bookings and payments. | [Live demo](https://tellytick.com/local/) |
+| [**PersistApp**] | Persistent Calendar Alerts | Persist keeps ringing until you act. Designed for professionals who cannot afford missed meetings, calls, or deadlines. | [Live demo](https://persistapp.tech/) |
 | [**PM Toolkit**](https://github.com/sharmaeklavya/pm-toolkit) | Release checklist, PR template, sprint retro, Jira workflow guide | Markdown | [Repo](https://github.com/sharmaeklavya/pm-toolkit) |
 | [**Sprint Board**](https://github.com/sharmaeklavya/sprint-board) | Kanban board with WIP limits, cycle-time tracking and a release gate | HTML · CSS · JavaScript | [Live demo](https://proj-sprintboard.netlify.app/) |
+| [**Chatter**](https://github.com/sharmaeklavya/chatter-app) | Real-time chat app with topic rooms, live user list and join/leave notices | Socket.IO · Express · React · Tailwind | [Live demo](https://proj-chatter.netlify.app) |
+| [**Invoice App**](https://github.com/sharmaeklavya/invoice-app) | Mobile-first invoicing app with role-based access (Admin / Manager / Executive) and PDF download | React · Express · MongoDB · Bootstrap | [Live demo](https://proj-invoice.netlify.app) |
 
 
 ### `> tech.i.work.with`
